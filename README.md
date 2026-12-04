@@ -12,7 +12,7 @@
 > i like minimalist & monochrome design
 
 ### - skills
-> * claude code<br>
+> claude code ★<br>
 > swift, javascript, python, html, css
 
 ### - setup
