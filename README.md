@@ -12,8 +12,8 @@
 > i like minimalist & monochrome design
 
 ### - skills
-> ✦ claude code<br>
-> ★ swift, javascript, python, html, css
+> claude code, openai codex<br>
+> swift, javascript, python, html, css
 
 ### - setup
 > macbook air m4 (midnight)<br>
