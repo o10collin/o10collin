@@ -8,7 +8,7 @@
 
 ### - whoami
 > 16 y/o software engineer and founder @examHQ<br>
-> currently specializing in ai-assisted app development
+> currently specializing in ai-assisted app development<br>
 > i like minimalist & monochrome design
 
 ### - skills
