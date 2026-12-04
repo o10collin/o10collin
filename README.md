@@ -8,10 +8,12 @@
 
 ### - whoami
 > 16 y/o software engineer and founder @examHQ<br>
+> currently specializing in ai-assisted app development
 > i like minimalist & monochrome design
 
 ### - skills
-> swift, javascript, python, html, css, 
+> * claude code
+> swift, javascript, python, html, css
 
 ### - setup
 > macbook air m4 (midnight)<br>
