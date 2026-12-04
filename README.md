@@ -16,7 +16,7 @@
 > swift, javascript, python, html, css
 
 ### - setup
-> macbook air m4 (midnight)<br>
+> m4 macbook air 13"<br>
 > keychron m3 mini<br>
 > nuphy node75 low profile<br>
 
