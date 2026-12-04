@@ -7,14 +7,16 @@
 ```
 
 ### - whoami
-> 16 y/o software engineer and (hopefully) a comp sci student in the future<br>
+> 16 y/o software engineer and founder @examHQ<br>
 > i like minimalist & monochrome design
 
 ### - skills
-> javascript, python, html, css
+> swift, javascript, python, html, css, 
 
 ### - setup
 > macbook air m4 (midnight)<br>
-> samsung odyssey g5<br>
-> dierya dk63 (to be upgraded)<br>
-> msi clutch gm11 (to be upgraded)<br>
+> keychron m3 mini<br>
+> nuphy node75 low profile<br>
+
+### - mail
+> contact(at)collin-richter(.)de
