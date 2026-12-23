@@ -6,19 +6,14 @@
            `-    \`_`"'-
 ```
 
-### - whoami
-> I am a 16 y/o solo founder from Germany<br>
-> who is building and scaling apps.<br>
-> I like minimalist & monochrome design.
-
 ### - skills
-> Claude Code, OpenAI Codex<br>
-> Swift, Javascript, Python, HTML, CSS
+> agentic - claude code, openai codex<br>
+> manual - javascript, python, html, css
 
 ### - setup
-> M4 Macbook Air 13"<br>
-> Keychron M3 Mini<br>
-> nuphy Node75 Low Profile<br>
+> m4 macbook air 13"<br>
+> keychron m3 mini<br>
+> nuphy node75 low profile<br>
 
 ### - mail
 > collin at richter dot cv
