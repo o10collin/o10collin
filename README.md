@@ -7,8 +7,8 @@
 ```
 
 ### - whoami
-> 16 y/o solo founder from Germmany<br>
-> building and scaling apps.<br>
+> I am a 16 y/o solo founder from Germany<br>
+> who is building and scaling apps.<br>
 > I like minimalist & monochrome design.
 
 ### - skills
