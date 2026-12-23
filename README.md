@@ -7,8 +7,8 @@
 ```
 
 ### - whoami
-> 16 y/o software engineer and founder @examHQ<br>
-> currently specializing in ai-assisted app development<br>
+> 16 y/o solo founder from germany<br>
+> building and scaling apps<br>
 > i like minimalist & monochrome design
 
 ### - skills
@@ -21,4 +21,4 @@
 > nuphy node75 low profile<br>
 
 ### - mail
-> contact(at)collin-richter(.)de
+> collin at richter dot cv
