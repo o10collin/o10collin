@@ -7,18 +7,18 @@
 ```
 
 ### - whoami
-> 16 y/o solo founder from germany<br>
-> building and scaling apps<br>
-> i like minimalist & monochrome design
+> 16 y/o solo founder from Germmany<br>
+> building and scaling apps.<br>
+> I like minimalist & monochrome design.
 
 ### - skills
-> claude code, openai codex<br>
-> swift, javascript, python, html, css
+> Claude Code, OpenAI Codex<br>
+> Swift, Javascript, Python, HTML, CSS
 
 ### - setup
-> m4 macbook air 13"<br>
-> keychron m3 mini<br>
-> nuphy node75 low profile<br>
+> M4 Macbook Air 13"<br>
+> Keychron M3 Mini<br>
+> nuphy Node75 Low Profile<br>
 
 ### - mail
 > collin at richter dot cv
